@@ -1,6 +1,5 @@
 """
 Esports Early-Game Match Predictor
-Streamlit Deployment App — Phase 12
 
 Run with: streamlit run app.py
 Requires: models/ folder with trained artifacts from the capstone notebook
