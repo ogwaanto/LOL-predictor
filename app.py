@@ -168,7 +168,7 @@ with st.sidebar:
         "Predicts League of Legends match outcomes from "
         "10-minute early-game statistics.\n\n"
         "Dataset: Diamond Ranked (Kaggle)\n\n"
-        "Phase 12 of the Esports ML Capstone"
+        "Features: Gold/XP diff, kills, objectives, vision, etc.\n\n"
     )
 
 
@@ -544,5 +544,4 @@ st.markdown("---")
 st.caption(
     "Esports Early-Game Match Predictor · "
     "League of Legends Diamond Ranked Games (10 min) · "
-    "Capstone Project Phase 12"
 )
